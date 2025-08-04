@@ -26,4 +26,65 @@
 
 body {
   font-size: 16px;
+  font-family: 'WorkSans', sans-serif;
+}
+
+.container {
+  background-color: var(--purple-100);
+  min-height: 100vh;
+  background-image: url('./assets/images/background-pattern-mobile.svg');
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.card {
+  margin: 0 auto;
+  max-width: 90%;
+  background-color: var(--white);
+  max-height: 80%;
+  border-radius: 5px;
+  padding: 1.5rem;
+}
+
+.card__title {
+  display: inline;
+  margin-left: 1rem;
+}
+
+.card__title--container {
+  margin-bottom: 1rem;
+}
+
+.card__dropdown {
+  border-bottom: solid 1px var(--purple-100);
+  padding: 1rem 0;
+}
+
+.card__dropdown h2 {
+  font-size: 1rem;
+}
+
+.card__dropdown:last-child {
+  border-bottom: none;
+}
+
+.card__dropdown--header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.card__dropdown--paragraph {
+  margin-top: 1rem;
+  color: var(--purple-600);
+  font-size: .875rem;
+  text-align: left;
+}
+
+@media (min-width: 375px) {
+  .container {
+    background-image: url('./assets/images/background-pattern-desktop.svg');
+  }
 }
