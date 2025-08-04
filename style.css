@@ -40,7 +40,7 @@ body {
 
 .card {
   margin: 0 auto;
-  max-width: 90%;
+  width: 90%;
   background-color: var(--white);
   max-height: 80%;
   border-radius: 5px;
@@ -86,5 +86,9 @@ body {
 @media (min-width: 375px) {
   .container {
     background-image: url('./assets/images/background-pattern-desktop.svg');
+  }
+
+  .card {
+    max-width: 600px;
   }
 }
